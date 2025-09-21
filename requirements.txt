@@ -1,0 +1,12 @@
+python-dateutil
+dateparser
+beautifulsoup4
+pandas
+openai
+transformers
+torch
+spacy
+flask
+python-dotenv
+google-auth
+google-auth-oauthlib
